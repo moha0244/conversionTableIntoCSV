@@ -1,0 +1,8 @@
+Group,SubGroup,User,AttributeName,Value,Type,Units,PropertyBag
+0-TueOct0313:42:442023@tm2EXPORT,,,AircraftNumber,55001,ascii,,
+1-TueOct0313:42:442023@tm2EXPORT,,,CoPilot,,ascii,,
+2-TueOct0313:42:442023@tm2EXPORT,,,ConfigDatetime,2023-10-03 08:42:34,ascii,,
+3-TueOct0313:42:442023@tm2EXPORT,,,FTE,,ascii,,
+4-TueOct0313:42:442023@tm2EXPORT,,,FlightDate,02/13/24,ascii,,
+5-TueOct0313:42:442023@tm2EXPORT,,,FlightNumber,,ascii,,
+6-TueOct0313:42:442023@tm2EXPORT,,,Pilot,,ascii,,

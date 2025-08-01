@@ -1,0 +1,27 @@
+Parameter,ParameterID,UpdateRate,ParamType,ParamCategory,PropertyBag
+0 TIME$_MILLISEC_MasterDAR3Time,2,50.000000000,discrete,Time,\AlgorithmId=1\DataSourceName=Custom\DataSourceNumber=0
+1 TIME$_DAY_MasterDAR3Time,1,50.000000000,discrete,Time,\AlgorithmId=0\DataSourceName=Custom\DataSourceNumber=0
+2 TIME$_MILLISEC_MnACQ1,2,512.000000000,discrete,Time,\AlgorithmId=4\DataSourceName=Custom\DataSourceNumber=1
+3 TIME$_DAY_MnACQ1,1,512.000000000,discrete,Time,\AlgorithmId=3\DataSourceName=Custom\DataSourceNumber=1
+4 TIME$_MILLISEC_MnACQ3,2,512.000000000,discrete,Time,\AlgorithmId=40\DataSourceName=Custom\DataSourceNumber=2
+5 TIME$_DAY_MnACQ3,1,512.000000000,discrete,Time,\AlgorithmId=39\DataSourceName=Custom\DataSourceNumber=2
+6 TIME$_MILLISEC_nDAU08,2,1024.000000000,discrete,Time,\AlgorithmId=86\DataSourceName=Custom\DataSourceNumber=3
+7 TIME$_DAY_nDAU08,1,1024.000000000,discrete,Time,\AlgorithmId=85\DataSourceName=Custom\DataSourceNumber=3
+8 TIME$_MILLISEC_nDAU1,2,400.000000000,discrete,Time,\AlgorithmId=172\DataSourceName=Custom\DataSourceNumber=4
+9 TIME$_DAY_nDAU1,1,400.000000000,discrete,Time,\AlgorithmId=171\DataSourceName=Custom\DataSourceNumber=4
+10 TIME$_MILLISEC_nDAU11,2,512.000000000,discrete,Time,\AlgorithmId=8329\DataSourceName=Custom\DataSourceNumber=5
+11 TIME$_DAY_nDAU11,1,512.000000000,discrete,Time,\AlgorithmId=8328\DataSourceName=Custom\DataSourceNumber=5
+12 TIME$_MILLISEC_nDAU2,2,512.000000000,discrete,Time,\AlgorithmId=8441\DataSourceName=Custom\DataSourceNumber=6
+13 TIME$_DAY_nDAU2,1,512.000000000,discrete,Time,\AlgorithmId=8440\DataSourceName=Custom\DataSourceNumber=6
+14 TIME$_MILLISEC_nDAU3,2,500.000000000,discrete,Time,\AlgorithmId=8539\DataSourceName=Custom\DataSourceNumber=7
+15 TIME$_DAY_nDAU3,1,500.000000000,discrete,Time,\AlgorithmId=8538\DataSourceName=Custom\DataSourceNumber=7
+16 TIME$_MILLISEC_nDAU4,2,512.000000000,discrete,Time,\AlgorithmId=11954\DataSourceName=Custom\DataSourceNumber=8
+17 TIME$_DAY_nDAU4,1,512.000000000,discrete,Time,\AlgorithmId=11953\DataSourceName=Custom\DataSourceNumber=8
+18 TIME$_MILLISEC_nDAU5,2,512.000000000,discrete,Time,\AlgorithmId=12086\DataSourceName=Custom\DataSourceNumber=9
+19 TIME$_DAY_nDAU5,1,512.000000000,discrete,Time,\AlgorithmId=12085\DataSourceName=Custom\DataSourceNumber=9
+20 TIME$_MILLISEC_nDAU6,2,512.000000000,discrete,Time,\AlgorithmId=13445\DataSourceName=Custom\DataSourceNumber=10
+21 TIME$_DAY_nDAU6,1,512.000000000,discrete,Time,\AlgorithmId=13444\DataSourceName=Custom\DataSourceNumber=10
+22 TIME$_MILLISEC_nDAU7,2,512.000000000,discrete,Time,\AlgorithmId=13560\DataSourceName=Custom\DataSourceNumber=11
+23 TIME$_DAY_nDAU7,1,512.000000000,discrete,Time,\AlgorithmId=13559\DataSourceName=Custom\DataSourceNumber=11
+24 TIME$_MILLISEC_nRTM7,2,32.000000000,discrete,Time,\AlgorithmId=13698\DataSourceName=Custom\DataSourceNumber=12
+25 TIME$_DAY_nRTM7,1,32.000000000,discrete,Time,\AlgorithmId=13697\DataSourceName=Custom\DataSourceNumber=12

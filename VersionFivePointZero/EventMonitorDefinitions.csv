@@ -1,0 +1,4 @@
+EventGroup,EventSubGroup,EventTitle,EventDescription,EventArgument,PersistCount,HoldCount,SortPriority,Color,EventMarkerTrigger,EventMarkerText
+0-TueOct0313:42:372023@tm2EXPORT,,SteepSTBY,SteepSTBY,FTE_Steep.FTE_Steep_Approach_STBY == 1,,3,2,16776960,1,S
+1-TueOct0313:42:372023@tm2EXPORT,,SteepFLARE,SteepFLARE,FTE_Steep.FTE_Steep_Approach_FLARE == 1,,3,1,255,1,F
+2-TueOct0313:42:372023@tm2EXPORT,,Touchdown,Touchdown,"((Prev(J3214330,1)==0)&&(Prev(J3214333,1)==0)&&(FTE_Steep.FTE.WoW_LMG)==0) & (J3214330ÎÎJ3214333)",,3,3,65280,1,T

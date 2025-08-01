@@ -1,0 +1,1 @@
+Envelope,Parameter,TIS,Comment,ShowInPlot,FromPickXY,XValue,YValue,EnvelopeLL,EnvelopeLLTime,MinLL,minLLTime,MaxLL,maxLLTime,Maneuver,Direction,Location,%MRR,ActualMach,TargetMach,ActualAltitude,TargetAltitude,ActualNzW,TargetNzW,ActualNz,TargetNz,RollRate,AirSpeed,LeftWingFuel,RightWingFuel,TotalFuel,GrossWeight,LongCG,NzWLimiterSetting,Purpose,PropertyBag
